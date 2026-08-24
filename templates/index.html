@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ EPL Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">⚽ EPL Predictor</h1>
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/predict">Match Predictor</a>
+                <a href="/standings">Standings</a>
+                <a href="/top-scorer">Top Scorer</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="hero">
+            <h1>⚽ Predict the Premier League</h1>
+            <p>AI-powered predictions for match winners, final standings, and top goal scorers</p>
+            <div class="hero-buttons">
+                <a href="/predict" class="btn-primary">Predict Match →</a>
+                <a href="/standings" class="btn-secondary">View Standings →</a>
+            </div>
+        </header>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3>Match Predictor</h3>
+                <p>Predict who will win any Premier League match</p>
+                <a href="/predict" class="btn-secondary">Try Now →</a>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Final Standings</h3>
+                <p>See predicted final league table</p>
+                <a href="/standings" class="btn-secondary">View →</a>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚽</div>
+                <h3>Top Scorer</h3>
+                <p>Who will score the most goals this season?</p>
+                <a href="/top-scorer" class="btn-secondary">See →</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>Data powered by Football-Data.org | Built with ❤️</p>
+    </footer>
+</body>
+</html>
